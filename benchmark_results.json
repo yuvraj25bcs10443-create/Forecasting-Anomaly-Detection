@@ -1,0 +1,19 @@
+{
+  "series_length": 480,
+  "rolling_origin_backtest": {
+    "folds": 10,
+    "horizon": 24,
+    "model_rmse": 1.6396,
+    "seasonal_naive_rmse": 2.4294,
+    "model_mae": 1.2728,
+    "mase": 0.6405,
+    "mape": 0.0199,
+    "rmse_improvement_vs_naive": 0.3251
+  },
+  "monitoring_window_points": 160,
+  "injected_anomalies": 10,
+  "mad_only_f1": 1.0,
+  "hybrid_precision": 0.9091,
+  "hybrid_recall": 1.0,
+  "hybrid_f1": 0.9524
+}

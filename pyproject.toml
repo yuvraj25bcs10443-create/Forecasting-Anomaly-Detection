@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeseries-forecast-anomaly"
+version = "0.1.0"
+description = "Time-series autoregressive Fourier forecaster, rolling-origin backtester, and EWMA+MAD+IsolationForest anomaly detector."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scikit-learn>=1.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
